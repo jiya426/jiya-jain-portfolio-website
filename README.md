@@ -42,7 +42,7 @@ My certifications and achievements are available in the portfolio.
 
 ## 🌐 Portfolio Website
 
-Coming Soon!
+https://jiya-jain-dev-portfolio.netlify.app/
 
 ---
 
