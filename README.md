@@ -38,7 +38,7 @@ My certifications and achievements are available in the portfolio.
 ## 📫 Connect With Me
 
 - **GitHub:** https://github.com/jiya426
-- **LinkedIn:** Add your LinkedIn profile URL here.
+- **LinkedIn:** https://www.linkedin.com/in/jiya-jain9876/
 
 ## 🌐 Portfolio Website
 
